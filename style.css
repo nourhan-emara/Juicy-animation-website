@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* font-family: "Anton", sans-serif; */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.hero {
+    position: relative;
+    background: #825dd4;
+    height: 100vh;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 100%;
+    background: radial-gradient(circle, #bd9fff, transparent, transparent);
+    z-index: 1;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    z-index: 1000;
+}
+
+header nav {
+    width: 80%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+header .nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+header .nav-links a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 20px;
+    transition: .3s;
+}
+
+header .nav-links a:hover {
+    color: #fff;
+}
+
+
+.hero .container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+#can {
+    position: absolute;
+    width: 35%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+}
+
+#leaf {
+    position: absolute;
+    width: 12%;
+    top: 60%;
+    left: 10%;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.5s;
+    z-index: 10;
+}
+
+#blackberry1 {
+    position: absolute;
+    top: 40%;
+    left: 60%;
+    transform: translate(-50%, -50%);
+    width: 13vw;
+}
+
+#blackberry2 {
+    position: absolute;
+    top: 65%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    width: 15vw;
+}
+
+#blackberry3 {
+    position: absolute;
+    top: 35%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+    width: 6vw;
+}
+
+#coconoutleaf {
+    position: absolute;
+    top: 10%;
+    right: 0;
+    width: 20%;
+}
+
+.hero .container h1 {
+    font-size: 28vw;
+    font-weight: 900;
+    font-family: "Anton", sans-serif;
+    color: #fff;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+
+.about {
+    padding: 100px 0;
+    height: 100vh;
+}
+
+.about .text {
+    width: 50%;
+}
+
+.about .text h2 {
+    position: relative;
+    font-size: 3.5vw;
+    text-transform: capitalize;
+    color: #0d071c;
+    z-index: 20;
+}
+
+.about .text h2 span {
+    color: #825dd4;
+}
+
+
+.about .text .boxs {
+    display: flex;
+    gap: 50%;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+.about .text .boxs .box img {
+    width: 25%;
+    rotate: 60deg;
+}
+
+.about .text .boxs .box h4 {
+    font-size: 1.1vw;
+    color: #0d071c;
+    margin: 20px 0 10px;
+}
+
+.about .text .boxs .box p {
+    font-size: 0.9vw;
+    color: #4b4b4b;
+}
+
+.about .text .btn {
+    padding: 15px 45px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 1px solid #825dd4;
+    border-radius: 30px;
+    background-color: #825dd4;
+    text-decoration: none;
+    color: #fff;
+    transition: .3s;
+}
+
+.about .text .btn:hover {
+    background: transparent;
+    color: #825dd4;
+}
+
+.stand {
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #bd9fff;
+    padding-top: 130px;
+}
+
+.stand .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.stand img {
+    width: 55%;
+}
+
+.stand h3 {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 26vh;
+    font-family: "Anton", sans-serif;
+    color: #6a47b4;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+}
+
+
+
+/* ============================= */
+/*        RESPONSIVE             */
+/* ============================= */
+
+@media (max-width: 992px) {
+
+    .container,
+    header nav {
+        width: 90%;
+    }
+
+    #blackberry1 {
+        width: 15vw;
+    }
+
+    #blackberry2 {
+        width: 17vw;
+    }
+
+    #blackberry3 {
+        width: 7vw;
+    }
+
+    #leaf {
+        width: 14%;
+    }
+
+    #coconoutleaf {
+        width: 25%;
+    }
+
+    .about .text {
+        width: 70%;
+    }
+
+    .about .text h2 {
+        font-size: 5vw;
+    }
+
+    .about .text .boxs {
+        gap: 20%;
+    }
+
+    .about .text .box h4 {
+        font-size: 1.8vw;
+    }
+
+    .about .text .box p {
+        font-size: 1.5vw;
+    }
+
+    .stand h3 {
+        font-size: 18vw;
+    }
+}
+
+
+/* ============================= */
+/*           TABLET              */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        height: 100svh;
+        min-height: 600px;
+    }
+
+    header {
+        height: 70px;
+    }
+
+    header nav {
+        width: 90%;
+    }
+
+    header .logo {
+        font-size: 32px;
+    }
+
+    header .nav-links {
+        gap: 18px;
+    }
+
+    header .nav-links a {
+        font-size: 15px;
+    }
+
+
+    /* HERO */
+
+    .hero .container h1 {
+        font-size: 25vw;
+        letter-spacing: 3px;
+    }
+
+    #can {
+        width: 58%;
+    }
+
+    #leaf {
+        width: 18%;
+        left: 4%;
+        top: 62%;
+    }
+
+    #blackberry1 {
+        width: 17vw;
+        top: 38%;
+        left: 70%;
+    }
+
+    #blackberry2 {
+        width: 18vw;
+        top: 67%;
+        left: 30%;
+    }
+
+    #blackberry3 {
+        width: 8vw;
+        top: 33%;
+        left: 30%;
+    }
+
+    #coconoutleaf {
+        width: 30%;
+        top: 8%;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        height: auto;
+        min-height: 100vh;
+        padding: 100px 0;
+    }
+
+    .about .text {
+        width: 100%;
+    }
+
+    .about .text h2 {
+        font-size: 7vw;
+        line-height: 1.15;
+    }
+
+    .about .text .boxs {
+        gap: 40px;
+        margin-top: 40px;
+        margin-bottom: 50px;
+    }
+
+    .about .text .boxs .box {
+        width: 45%;
+    }
+
+    .about .text .boxs .box img {
+        width: 35px;
+    }
+
+    .about .text .box h4 {
+        font-size: 18px;
+    }
+
+    .about .text .box p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* THIRD SECTION */
+
+    .stand {
+        height: 80vh;
+        min-height: 550px;
+        padding-top: 100px;
+    }
+
+    .stand img {
+        width: 75%;
+    }
+
+    .stand h3 {
+        font-size: 16vw;
+        letter-spacing: 3px;
+    }
+}
+
+
+/* ============================= */
+/*           MOBILE              */
+/* ============================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 550px;
+    }
+
+    header {
+        height: 65px;
+    }
+
+    header nav {
+        width: 92%;
+    }
+
+    header .logo {
+        font-size: 28px;
+    }
+
+    header .nav-links {
+        gap: 10px;
+    }
+
+    header .nav-links a {
+        font-size: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero .container h1 {
+        font-size: 27vw;
+        letter-spacing: 1px;
+    }
+
+    #can {
+        width: 72%;
+    }
+
+    #leaf {
+        width: 22%;
+        left: 1%;
+        top: 65%;
+    }
+
+    #blackberry1 {
+        width: 22vw;
+        top: 37%;
+        left: 78%;
+    }
+
+    #blackberry2 {
+        width: 24vw;
+        top: 70%;
+        left: 23%;
+    }
+
+    #blackberry3 {
+        width: 10vw;
+        top: 32%;
+        left: 25%;
+    }
+
+    #coconoutleaf {
+        width: 38%;
+        top: 7%;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        padding: 80px 0;
+    }
+
+    .about .text h2 {
+        font-size: 9vw;
+    }
+
+    .about .text .boxs {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about .text .boxs .box {
+        width: 100%;
+    }
+
+    .about .text .boxs .box img {
+        width: 40px;
+    }
+
+    .about .text .box h4 {
+        font-size: 17px;
+    }
+
+    .about .text .box p {
+        font-size: 14px;
+    }
+
+    .about .text .btn {
+        display: inline-block;
+        font-size: 15px;
+        padding: 12px 30px;
+    }
+
+
+    /* THIRD SECTION */
+
+    .stand {
+        height: 70vh;
+        min-height: 500px;
+    }
+
+    .stand img {
+        width: 90%;
+    }
+
+    .stand h3 {
+        font-size: 18vw;
+    }
+}
